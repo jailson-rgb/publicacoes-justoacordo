@@ -287,3 +287,8 @@ As duas marcas usam os MESMOS desenhos (cada uma na sua identidade). Para os per
   Justo Acordo) e stories com esses números em qualquer semana. Citar "CNJ, Justiça em Números 2026 (ano-base 2025)";
   conferir cada número no PDF oficial antes de usar.
 
+## Placar só quando o valor mudar (Jailson, 30/11/2026)
+- Story de placar (segunda) e post "Números do mês" SÓ quando o valor líquido acumulado arredondado (ex.: "R$ 1,6 milhão")
+  tiver AUMENTADO em relação ao último placar publicado. Se o valor não mudou, a segunda usa outro tema do rodízio
+  (dica para o credor, você sabia?, número do mercado com fonte e mês) e não há "Números do mês".
+

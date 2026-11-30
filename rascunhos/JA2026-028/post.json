@@ -1,0 +1,17 @@
+{
+ "id": "JA2026-028",
+ "tipo": "Carrossel",
+ "tema": "Justiça em Números 2026 – execução judicial x acordo extrajudicial",
+ "formato": "carrossel curto · dado+comparativo+frase",
+ "laminas": [
+  {"layout": "dado", "chamada": "Justiça em Números 2026", "numero": "71%",
+   "titulo": "é a taxa de congestionamento da fase de execução na Justiça brasileira",
+   "texto": "Na fase de conhecimento, são 59%. A execução é a etapa mais travada: de cada 100 execuções em tramitação no ano, cerca de 71 ficaram sem solução.",
+   "fonte": "CNJ, Justiça em Números 2026 (ano-base 2025)", "fundo": "rosa"},
+  {"layout": "comparativo", "titulo": "Dois caminhos para o mesmo crédito", "esquerda": "Execução judicial",
+   "itens_esquerda": ["A fase mais congestionada do Judiciário", "Custas e etapas formais", "Ritmo da pauta do tribunal"],
+   "direita": "Acordo extrajudicial",
+   "itens_direita": ["Conversa direta e profissional", "Termo assinado vale como título executivo (CPC, art. 784, III)", "Se descumprido, o credor não volta à estaca zero"]},
+  {"layout": "frase", "frase": "Antes de entrar na fila, vale tentar a conversa certa.", "assinatura": "Justo Acordo", "fundo": "terra"}
+ ]
+}
