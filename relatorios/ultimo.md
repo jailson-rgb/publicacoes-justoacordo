@@ -1,6 +1,6 @@
-# Resultados – Justo Acordo – semana até 06/12/2026
+# Resultados – Justo Acordo – semana até 13/12/2026
 
-**Instagram @justo.acordo:** 69 seguidores (+2 na semana) · 7 publicações
+**Instagram @justo.acordo:** 77 seguidores (+8 na semana) · 7 publicações
 **Facebook:** 0 seguidores da Página
 
 ## Posts do feed (últimos 30 dias)
@@ -30,4 +30,4 @@ funciona com o público orgânico e tende a render melhor quando pago.
 - 17949551655359510/insights → (#10) Application does not have permission for this action
 - 18135935674665921/insights → (#10) Application does not have permission for this action
 
-<!-- seguidores_ig=69 -->
+<!-- seguidores_ig=77 -->
